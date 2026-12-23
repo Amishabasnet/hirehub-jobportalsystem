@@ -4,6 +4,7 @@ import { Search, MapPin } from "lucide-react";
 import "./Jobs.css";
 import Footer from "../../components/Footer/Footer";
 import Navbar from "../../components/Navbar/Navbar";
+import FilterSidebar from "../../components/FilterSidebar/FilterSidebar";
 
 function Jobs() {
   return (
@@ -48,8 +49,20 @@ function Jobs() {
               <button className="jobs-search-btn">
                 Search Jobs
               </button>
+
             </div>
           </div>
+        </section>
+
+        <section className="jobs-content">
+            <div className="jobs-layout">
+
+                <FilterSidebar />
+
+                <div className="jobs-results">
+
+                </div>
+            </div>
         </section>
 
       </main>

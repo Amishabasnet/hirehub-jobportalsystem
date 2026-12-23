@@ -7,6 +7,8 @@ import Hero from './components/Hero/Hero'
 import FeaturedJobs from './components/FeaturedJobs/FeaturedJobs'
 import PopularCategories from './components/PopularCategories/PopularCategories'
 import TopCompanies from './components/TopCompanies/TopCompanies'
+import Newsletter from './components/Newsletter/Newsletter'
+import Footer from './components/Footer/Footer'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -17,5 +19,7 @@ createRoot(document.getElementById('root')).render(
     <FeaturedJobs />
     <PopularCategories />
     <TopCompanies />
+    <Newsletter />
+    <Footer />
   </StrictMode>,
 )

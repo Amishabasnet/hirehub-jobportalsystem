@@ -5,6 +5,7 @@ import Navbar from './components/Navbar/Navbar'
 import Hero from './components/Hero/Hero'
 // import JobCard from './components/JobCard/JobCard'
 import FeaturedJobs from './components/FeaturedJobs/FeaturedJobs'
+import PopularCategories from './components/PopularCategories/PopularCategories'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -13,5 +14,6 @@ createRoot(document.getElementById('root')).render(
     <Hero />
     {/* <JobCard /> */}
     <FeaturedJobs />
+    <PopularCategories />
   </StrictMode>,
 )

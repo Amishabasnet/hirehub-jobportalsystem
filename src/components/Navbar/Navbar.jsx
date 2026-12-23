@@ -1,4 +1,5 @@
 import { Briefcase, Menu } from "lucide-react";
+import { Link } from "react-router-dom";
 import "./Navbar.css";
 function Navbar() {
     return (
@@ -11,8 +12,8 @@ function Navbar() {
                 </a>
 
                 <div className="nav-links">
-                    <a href="/" className="active">Home</a>
-                    <a href="#jobs">Find Jobs</a>
+                    <Link to="/">Home</Link>
+                    <Link to="/jobs">Find Jobs</Link>
                     <a href="#companies">Companies</a>
                     <a href="#footer">About Us</a>
                 </div>

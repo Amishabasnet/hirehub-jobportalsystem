@@ -5,6 +5,8 @@ import {
   Clock,
 } from "lucide-react";
 
+import { Link } from "react-router-dom";
+
 import "./JobCard.css";
 
 function JobCard({ job }) {
@@ -55,9 +57,9 @@ function JobCard({ job }) {
           {job.category}
         </span>
 
-        <button className="view-details-btn">
-          View Details →
-        </button>
+        <Link to={`/jobs/${job.id}`}>
+        View Details
+        </Link>
 
       </div>
 

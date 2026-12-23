@@ -1,0 +1,48 @@
+const jobs = [
+  {
+    id: 1,
+    title: "Junior React Developer",
+    company: "Tech Nepal Pvt. Ltd.",
+    location: "Kathmandu",
+    type: "Full Time",
+    salary: "Rs. 25,000 - 35,000",
+    category: "Development",
+    posted: "2 days ago",
+    logo: "T",
+  },
+  {
+    id: 2,
+    title: "QA Intern",
+    company: "Code Himalaya",
+    location: "Lalitpur",
+    type: "Internship",
+    salary: "Rs. 10,000 - 15,000",
+    category: "Testing",
+    posted: "1 day ago",
+    logo: "C",
+  },
+  {
+    id: 3,
+    title: "UI/UX Designer",
+    company: "Pixel Studio",
+    location: "Bhaktapur",
+    type: "Full Time",
+    salary: "Rs. 30,000 - 40,000",
+    category: "Design",
+    posted: "3 days ago",
+    logo: "P",
+  },
+  {
+    id: 4,
+    title: "Frontend Developer Intern",
+    company: "Digital Solutions",
+    location: "Kathmandu",
+    type: "Internship",
+    salary: "Rs. 8,000 - 12,000",
+    category: "Development",
+    posted: "Today",
+    logo: "D",
+  },
+];
+
+export default jobs;

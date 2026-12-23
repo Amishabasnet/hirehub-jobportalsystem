@@ -1,7 +1,7 @@
 .navbar {
     background-color: #fff;
     border-bottom: 1px solid #e5e7eb;
-    padding: 10px 0;
+    padding: 10px 40px;
 }
 
 .navbar-container {
@@ -29,12 +29,12 @@
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 40px;
+    gap: 60px;
 }
 
 .nav-links a{
     color: #64748b;
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 500;
 }
 

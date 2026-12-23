@@ -1,0 +1,103 @@
+.newsletter {
+    padding: 65px 60px;
+    background-color: #eef2ff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.newsletter-content {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.newsletter-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #ffffff;
+    color: #4f46e5;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.newsletter-content h2 {
+    font-size: 30px;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+.newsletter-content p {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.newsletter-form {
+    display: flex;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    gap: 12px;
+    background-color: #ffffff;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.newsletter-form input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 12px;
+    font-size: 16px;
+}
+
+.newsletter-form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: #4f46e5;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-weight: 600;
+}
+
+.newsletter-form button:hover {
+    background-color: #4338ca;
+}
+
+.newsletter-note {
+    display: block;
+    color: #94a3b8;
+    font-size: 16px;
+    margin-top: 16px;
+}
+
+@media (max-width: 500px) {
+    .newsletter-content h2{
+        font-size: 24px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-form button {
+        width: 100%;
+    }
+}

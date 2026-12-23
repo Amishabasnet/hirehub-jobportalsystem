@@ -2,11 +2,46 @@
 import { Search, MapPin } from "lucide-react";
 
 import "./Jobs.css";
+import jobs from "../../data/jobs";
 import Footer from "../../components/Footer/Footer";
 import Navbar from "../../components/Navbar/Navbar";
 import FilterSidebar from "../../components/FilterSidebar/FilterSidebar";
+import JobResult from "../../components/JobsResult/JobsResult";
+import { useState } from "react";
 
 function Jobs() {
+
+    const [searchTerm, setSearchTerm] = useState("");
+
+    const [filters, setFilters] = useState({
+        jobType: [],
+        location: [],
+        category: [],
+    });
+
+    const filteredJobs = jobs.filter((job) => {
+        const search = searchTerm.toLowerCase();
+
+        const matchesSearch = 
+        job.title.toLowerCase().includes(search) ||
+        job.company.toLowerCase().includes(search) ||
+        job.location.toLowerCase().includes(search) ||
+        job.category.toLowerCase().includes(search);
+
+
+        const matchesJobType = filters.jobType.length === 0 || filters.jobType.includes(job.type);
+
+        const matchesLocation = filters.location.length === 0 || filters.location.includes(job.location);
+
+        const matchesCategory = filters.category.length === 0 || filters.category.includes(job.category);
+
+        return (
+            matchesSearch &&
+            matchesJobType &&
+            matchesLocation &&
+            matchesCategory
+        );
+    });
   return (
     <>
       <Navbar />
@@ -57,10 +92,18 @@ function Jobs() {
         <section className="jobs-content">
             <div className="jobs-layout">
 
-                <FilterSidebar />
+                <FilterSidebar 
+                filters={filters}
+                setFilters={setFilters}/>
+
+                
 
                 <div className="jobs-results">
-
+                    <JobResult 
+                        jobs={filteredJobs}
+                        searchTerm={searchTerm}
+                        setSearchTerm={setSearchTerm}
+                    />
                 </div>
             </div>
         </section>

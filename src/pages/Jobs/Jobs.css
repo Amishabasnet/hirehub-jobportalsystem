@@ -63,22 +63,6 @@
   background: #4338ca;
 }
 
-.jobs-content {
-    padding: 50px 0;
-    background-color: #f8fafc;
-}
-
-.jobs-layout {
-    display: grid;
-    grid-template-columns: 260px 1fr;
-    gap: 24px;
-    align-items: start;
-}
-
-.jobs-results {
-    min-width: 0;
-}
-
 @media (max-width: 650px) {
   .jobs-search {
     flex-direction: column;
@@ -96,10 +80,4 @@
   .jobs-hero h1 {
     font-size: 28px;
   }
-}
-
-@media (max-width: 768px) {
-    .jobs-layout {
-        grid-template-columns: 1fr;
-    }
 }

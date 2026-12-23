@@ -1,0 +1,128 @@
+
+.job-results {
+  width: 100%;
+  min-width: 0;
+}
+
+.job-results-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.job-results-search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #334155;
+}
+
+.sort-select {
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 13px;
+  outline: none;
+}
+
+.results-count {
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.job-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.job-results-list .job-card {
+  width: 100%;
+}
+
+.job-results-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.jobs-results-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 180px;
+    max-width: 300px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 12px 14px;
+    color: #94a3b8;
+}
+
+.jobs-results-sort {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #64748b;
+}
+
+.jobs-results-sort select {
+    max-width: 190px;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #334155;
+    font-size: 14px;
+}
+
+.filter-header h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.no-jobs-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.no-jobs-found svg {
+  color: #94a3b8;
+}
+
+.no-jobs-found h3 {
+  color: #1e293b;
+}
+
+.no-jobs-found p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .job-results-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .job-results-search {
+    max-width: 100%;
+  }
+
+  .job-results-sort select {
+    flex: 1;
+    max-width: none;
+  }
+}

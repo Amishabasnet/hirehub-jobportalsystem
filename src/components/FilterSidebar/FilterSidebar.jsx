@@ -1,115 +1,110 @@
+
 import { SlidersHorizontal } from "lucide-react";
 import "./FilterSidebar.css";
 
-function FilterSidebar() {
-    return(
-        <aside className="filter-sidebar">
+function FilterSidebar({ filters, setFilters }) {
+  const filterOptions = {
+    jobType: ["Full Time", "Internship", "Part Time", "Remote"],
+    location: [
+      "Kathmandu",
+      "Lalitpur",
+      "Bhaktapur",
+      "Pokhara",
+      "Chitwan",
+    ],
+    category: [
+      "Development",
+      "Design",
+      "Testing",
+      "Marketing",
+      "Data Science",
+    ],
+  };
 
-            <div className="filter-header">
-                <h3>
-                    <SlidersHorizontal size={20}/>
-                    Filters
-                </h3>
+  function handleCheckboxChange(group, value) {
+    setFilters((prev) => {
+      const selected = prev[group];
 
-                <button className="clear-filter">Clear All</button>
-            </div>
+      const updated = selected.includes(value)
+        ? selected.filter((item) => item !== value)
+        : [...selected, value];
 
-            {/* Job type  */}
-            <div className="filter-group">
-                <h4>Job Type</h4>
+      return {
+        ...prev,
+        [group]: updated,
+      };
+    });
+  }
 
-                <label>
-                    <input type="checkbox"
-                    value="Full Time" /> Full Time 
-                    <span>(24)</span>
-                </label>
+  function clearFilters() {
+    setFilters({
+      jobType: [],
+      location: [],
+      category: [],
+    });
+  }
 
-                <label>
-                    <input type="checkbox"
-                    value="Internship" />
-                    Internship
-                    <span>(16)</span>
-                </label>
+  function renderFilterGroup(title, group, options) {
+    return (
+      <div className="filter-group">
+        <h4>{title}</h4>
 
-                <label>
-                    <input type="checkbox"
-                    value="Part Time" />
-                    Part Time
-                    <span>(8)</span>
-                </label>
+        <div className="filter-options">
+          {options.map((option) => (
+            <label className="filter-option" key={option}>
+              <input
+                type="checkbox"
+                checked={filters[group].includes(option)}
+                onChange={() =>
+                  handleCheckboxChange(group, option)
+                }
+              />
 
-                <label>
-                    <input type="checkbox" value="Remote"/>
-                    Remote <span>(6)</span>
-                </label>
-            </div>
+              <span>{option}</span>
+            </label>
+          ))}
+        </div>
+      </div>
+    );
+  }
 
+  return (
+    <aside className="filter-sidebar">
 
-            {/* location */}
-            <div className="filter-group">
-                <h4>Location</h4>
+      <div className="filter-header">
+        <h3>
+          <SlidersHorizontal size={18} />
+          Filters
+        </h3>
 
-                <label>
-                    <input type="checkbox" value="Kathmandu"/>Kathmandu 
-                    <span>(18)</span>
-                </label>
+        <button
+          className="clear-filter-btn"
+          onClick={clearFilters}
+        >
+          Clear All
+        </button>
+      </div>
 
-                <label>
-                    <input type="checkbox" value="Lalitpur"/>Lalitpur 
-                    <span>(12)</span>
-                </label>
+      {renderFilterGroup(
+        "Job Type",
+        "jobType",
+        filterOptions.jobType
+      )}
 
-                <label>
-                    <input type="checkbox" value="Bhaktapur"/>Bhaktapur 
-                    <span>(7)</span>
-                </label>
+      {renderFilterGroup(
+        "Location",
+        "location",
+        filterOptions.location
+      )}
 
-                <label>
-                    <input type="checkbox" value="Pokhara"/>Pokhara 
-                    <span>(5)</span>
-                </label>
+      {renderFilterGroup(
+        "Category",
+        "category",
+        filterOptions.category
+      )}
 
-                <label>
-                    <input type="checkbox" value="Butwal"/>Butwal 
-                    <span>(6)</span>
-                </label>
-            </div>
-
-
-            {/* category */}
-            <div className="filter-group">
-                <h4>Category</h4>
-
-                <label>
-                    <input type="checkbox" value="Development" />
-                    Development <span>(20)</span>
-                </label>
-
-                <label>
-                    <input type="checkbox" value="Design" />
-                    Design <span>(8)</span>
-                </label>
-
-                <label>
-                    <input type="checkbox" value="Testing" />
-                    Testing <span>(6)</span>
-                </label>
-
-                <label>
-                    <input type="checkbox" value="Marketing" />
-                    Marketing <span>(5)</span>
-                </label>
-
-                <label>
-                    <input type="checkbox" value="Data Science" />
-                    Development <span>(4)</span>
-                </label>
-            </div>
-
-            <button className="apply-filter-btn">
-                Apply Filters
-            </button>
-        </aside>
-    )
+    </aside>
+  );
 }
+
 export default FilterSidebar;

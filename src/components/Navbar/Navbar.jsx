@@ -14,6 +14,8 @@ function Navbar() {
                 <div className="nav-links">
                     <Link to="/">Home</Link>
                     <Link to="/jobs">Find Jobs</Link>
+                    <Link to="/saved-jobs">
+                    Saved Jobs</Link>
                     <a href="#companies">Companies</a>
                     <a href="#footer">About Us</a>
                 </div>

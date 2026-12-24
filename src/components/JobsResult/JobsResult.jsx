@@ -48,16 +48,7 @@ function JobsResult({ jobs, searchTerm, setSearchTerm }){
 
                 <div className="job-results-controls">
 
-                    <div className="job-results-search">
-                        <Search size={16}/>
-
-                        <input type="text"
-                        placeholder="Search jobs, companies..."
-                        value={searchTerm}
-                        onChange={(e) => setSearchTerm(e.target.value)} />
-                    </div>
-
-                    <div className="job-results-sory">
+                    <div className="job-results-sort">
                         <ArrowUpDown size={16} />
 
                         <select value={sortBy}

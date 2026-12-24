@@ -5,6 +5,12 @@
   border-radius: 12px;
   padding: 22px;
   transition: 0.3s ease;
+  width: 100%;
+  min-width: 0;
+}
+
+.job-card * {
+  box-sizing: border-box;
 }
 
 .job-card:hover {
@@ -17,6 +23,14 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+.job-card-meta {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  flex-wrap: wrap;
+  box-sizing: border-box;
 }
 
 .company-logo {

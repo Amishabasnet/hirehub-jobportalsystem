@@ -1,0 +1,68 @@
+.job-info {
+    width: 100%;
+    max-width: 1200px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(79, 70, 229, 0.04);
+    gap: 28px;
+}
+
+.job-description, .key-responsibilities, .job-requirements {
+    margin-bottom: 0;
+}
+
+.job-info h3 {
+    color: #1e293b;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.job-description p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.keypoints, .requirements {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+}
+
+.keypoints li, .requirements li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.keypoints li svg, .requirements li svg {
+    min-width: 16px;
+    margin-top: 4px;
+    color: #4f46e5;
+    stroke-width: 3;
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .job-info {
+        padding: 20px;
+    }
+
+    .job-info h3 {
+        font-size: 16px;
+    }
+
+    .job-description p, .keypoints li, .requirements li {
+        font-size: 14px;
+    }
+}

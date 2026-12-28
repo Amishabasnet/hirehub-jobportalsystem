@@ -8,6 +8,7 @@ import Jobs from "./pages/Jobs/Jobs";
 import JobsDetails from "./pages/JobsDetails/JobsDetails";
 import SavedJobs from "./pages/SavedJobs/SavedJobs";
 import About from "./pages/About/About";
+import Companies from "./pages/Companies/Companies";
 
 function App() {
   return (
@@ -22,6 +23,8 @@ function App() {
         <Route path="/saved-jobs" element={<SavedJobs />}/>
 
         <Route path="/about" element={<About />}/>
+
+        <Route path="/companies" element={<Companies />} />
       </Routes>
     </BrowserRouter>
   );
